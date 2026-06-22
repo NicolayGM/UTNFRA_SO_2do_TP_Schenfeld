@@ -1,0 +1,92 @@
+2024-06-24 18:08:06,499 p=3444395 u=upszot n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2024-06-24 18:08:06,598 p=3444395 u=upszot n=ansible | PLAY [all] **********************************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:06,609 p=3444395 u=upszot n=ansible | TASK [Gathering Facts] **********************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,746 p=3444395 u=upszot n=ansible | ok: [localhost]
+2024-06-24 18:08:07,775 p=3444395 u=upszot n=ansible | TASK [include_role : 2do_parcial] ***********************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,805 p=3444395 u=upszot n=ansible | TASK [2do_parcial : debug] ******************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,817 p=3444395 u=upszot n=ansible | ok: [localhost] => {
+    "msg": "Tareas del 2do Parcial"
+}
+2024-06-24 18:08:07,836 p=3444395 u=upszot n=ansible | TASK [Otra tarea] ***************************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,851 p=3444395 u=upszot n=ansible | ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2024-06-24 18:08:07,885 p=3444395 u=upszot n=ansible | PLAY RECAP **********************************************************************************************************************************************************************************************************************************
+2024-06-24 18:08:07,885 p=3444395 u=upszot n=ansible | localhost                  : ok=3    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 12:26:16,415 p=12673 u=vagrant n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found
+localhost was 127.0.0.1
+
+2026-06-22 12:26:16,556 p=12673 u=vagrant n=ansible | PLAY [all] *********************************************************************
+2026-06-22 12:26:16,563 p=12673 u=vagrant n=ansible | TASK [Gathering Facts] *********************************************************
+2026-06-22 12:26:16,655 p=12673 u=vagrant n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nvagrant@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-06-22 12:26:17,579 p=12673 u=vagrant n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-22 12:26:17,579 p=12673 u=vagrant n=ansible | ok: [localhost]
+2026-06-22 12:26:17,587 p=12673 u=vagrant n=ansible | TASK [include_role : 2do_parcial] **********************************************
+2026-06-22 12:26:17,608 p=12673 u=vagrant n=ansible | included: 2do_parcial for localhost
+2026-06-22 12:26:17,616 p=12673 u=vagrant n=ansible | TASK [2do_parcial : debug] *****************************************************
+2026-06-22 12:26:17,628 p=12673 u=vagrant n=ansible | ok: [localhost] => {
+    "msg": "Tareas del 2do Parcial"
+}
+2026-06-22 12:26:17,642 p=12673 u=vagrant n=ansible | TASK [Otra tarea] **************************************************************
+2026-06-22 12:26:17,653 p=12673 u=vagrant n=ansible | ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-06-22 12:26:17,655 p=12673 u=vagrant n=ansible | PLAY RECAP *********************************************************************
+2026-06-22 12:26:17,655 p=12673 u=vagrant n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 12:26:17,655 p=12673 u=vagrant n=ansible | localhost                  : ok=4    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 12:32:45,051 p=13014 u=Nicolas n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found
+localhost was 127.0.0.1
+
+2026-06-22 12:32:45,176 p=13014 u=Nicolas n=ansible | PLAY [all] *********************************************************************
+2026-06-22 12:32:45,182 p=13014 u=Nicolas n=ansible | TASK [Gathering Facts] *********************************************************
+2026-06-22 12:32:45,268 p=13014 u=Nicolas n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nNicolas@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-06-22 12:32:46,189 p=13014 u=Nicolas n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python
+interpreter at /usr/bin/python3.10, but future installation of another Python
+interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.17/reference_appendices/interpreter_discovery.html for more information.
+
+2026-06-22 12:32:46,189 p=13014 u=Nicolas n=ansible | ok: [localhost]
+2026-06-22 12:32:46,199 p=13014 u=Nicolas n=ansible | TASK [include_role : 2do_parcial] **********************************************
+2026-06-22 12:32:46,220 p=13014 u=Nicolas n=ansible | included: 2do_parcial for localhost
+2026-06-22 12:32:46,228 p=13014 u=Nicolas n=ansible | TASK [2do_parcial : debug] *****************************************************
+2026-06-22 12:32:46,240 p=13014 u=Nicolas n=ansible | ok: [localhost] => {
+    "msg": "Tareas del 2do Parcial"
+}
+2026-06-22 12:32:46,254 p=13014 u=Nicolas n=ansible | TASK [Otra tarea] **************************************************************
+2026-06-22 12:32:46,266 p=13014 u=Nicolas n=ansible | ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-06-22 12:32:46,267 p=13014 u=Nicolas n=ansible | PLAY RECAP *********************************************************************
+2026-06-22 12:32:46,267 p=13014 u=Nicolas n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 12:32:46,267 p=13014 u=Nicolas n=ansible | localhost                  : ok=4    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 12:33:48,414 p=13126 u=Nicolas n=ansible | [WARNING]: A duplicate localhost-like entry was found (localhost). First found localhost was 127.0.0.1
+
+2026-06-22 12:33:48,536 p=13126 u=Nicolas n=ansible | PLAY [all] ***********************************************************************************************
+2026-06-22 12:33:48,542 p=13126 u=Nicolas n=ansible | TASK [Gathering Facts] ***********************************************************************************
+2026-06-22 12:33:48,629 p=13126 u=Nicolas n=ansible | fatal: [127.0.0.1]: UNREACHABLE! => {"changed": false, "msg": "Failed to connect to the host via ssh: Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.\r\nNicolas@127.0.0.1: Permission denied (publickey,password).", "unreachable": true}
+2026-06-22 12:33:49,543 p=13126 u=Nicolas n=ansible | [WARNING]: Platform linux on host localhost is using the discovered Python interpreter at
+/usr/bin/python3.10, but future installation of another Python interpreter could change the meaning of
+that path. See https://docs.ansible.com/ansible-core/2.17/reference_appendices/interpreter_discovery.html
+for more information.
+
+2026-06-22 12:33:49,543 p=13126 u=Nicolas n=ansible | ok: [localhost]
+2026-06-22 12:33:49,553 p=13126 u=Nicolas n=ansible | TASK [include_role : 2do_parcial] ************************************************************************
+2026-06-22 12:33:49,575 p=13126 u=Nicolas n=ansible | included: 2do_parcial for localhost
+2026-06-22 12:33:49,584 p=13126 u=Nicolas n=ansible | TASK [2do_parcial : debug] *******************************************************************************
+2026-06-22 12:33:49,596 p=13126 u=Nicolas n=ansible | ok: [localhost] => {
+    "msg": "Tareas del 2do Parcial"
+}
+2026-06-22 12:33:49,611 p=13126 u=Nicolas n=ansible | TASK [Otra tarea] ****************************************************************************************
+2026-06-22 12:33:49,623 p=13126 u=Nicolas n=ansible | ok: [localhost] => {
+    "msg": "Despues de la ejecucion del rol"
+}
+2026-06-22 12:33:49,624 p=13126 u=Nicolas n=ansible | PLAY RECAP ***********************************************************************************************
+2026-06-22 12:33:49,624 p=13126 u=Nicolas n=ansible | 127.0.0.1                  : ok=0    changed=0    unreachable=1    failed=0    skipped=0    rescued=0    ignored=0   
+2026-06-22 12:33:49,625 p=13126 u=Nicolas n=ansible | localhost                  : ok=4    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
